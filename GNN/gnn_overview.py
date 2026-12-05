@@ -1,3 +1,7 @@
+# The GNNModel and GraphGNNModel classes adapt Phillip Lippe's UvA DL Tutorial 7.
+# https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial7/GNN_overview.html
+# Copyright (c) 2020 Phillip Lippe. See licenses/uva-dl-notebooks.txt (MIT).
+
 # =============================================
 # Clean GNN Implementation (BO-ready + WSC aligned)
 # =============================================

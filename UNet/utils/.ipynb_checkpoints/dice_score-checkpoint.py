@@ -1,3 +1,6 @@
+# Adapted from milesial/Pytorch-UNet (GNU GPL v3, see UNet/LICENSE).
+# Project change recorded 2026-04-13: evaluate Dice loss without reducing the batch first.
+
 import torch
 from torch import Tensor
 

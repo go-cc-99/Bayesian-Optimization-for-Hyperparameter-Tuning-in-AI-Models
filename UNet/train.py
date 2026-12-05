@@ -1,3 +1,6 @@
+# Adapted from milesial/Pytorch-UNet (GNU GPL v3, see LICENSE).
+# Project changes recorded 2026-04-13: Carvana and ISIC loading and BO training support.
+
 from __future__ import annotations
 
 import argparse

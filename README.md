@@ -11,6 +11,24 @@ The optimization pipeline is designed for expensive model-training objectives wh
 
 ## Repository Structure
 
+### Paper, slides and results
+
+| Document | View | Download |
+| --- | --- | --- |
+| Paper (author manuscript) | [Read the paper](docs/paper.pdf) | [Download PDF](https://github.com/go-cc-99/Bayesian-Optimization-for-Hyperparameter-Tuning-in-AI-Models/raw/refs/heads/main/docs/paper.pdf) |
+| Presentation | [View the slides](docs/slides.pdf) | [Download PDF](https://github.com/go-cc-99/Bayesian-Optimization-for-Hyperparameter-Tuning-in-AI-Models/raw/refs/heads/main/docs/slides.pdf) |
+
+| Model | Datasets | Results |
+| --- | --- | --- |
+| GNN | MUTAG, PROTEINS | [Test accuracy](GNN/figures/) |
+| 3D CNN | COSI DC2, COSI DC3 | [Mean angular deviation](3DCNN/figures/) |
+| U-Net | Carvana, ISIC 2018 | [Validation Dice](UNet/figures/) |
+| Pythia-70M | TinyStories, TinyStories-Instruct | [Validation loss](Pythia/figures/) |
+
+See [third-party sources and license terms](THIRD_PARTY_NOTICES.md) for the code used in each experiment.
+
+### Source directories
+
 ```text
 .
 ├── 3DCNN/

@@ -1,3 +1,6 @@
+# Adapted from milesial/Pytorch-UNet (GNU GPL v3, see LICENSE).
+# Project changes recorded 2026-04-13: binary mask shaping and sigmoid evaluation.
+
 import torch
 import torch.nn.functional as F
 from tqdm import tqdm

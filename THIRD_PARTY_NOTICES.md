@@ -1,0 +1,13 @@
+# Third-party sources and license terms
+
+The repository contains code from several sources. Use the license accompanying each component when copying or modifying it. The repository has no project-wide license. The paper, presentation and experiment plots are separate research materials.
+
+| Local code | Source and scope |
+| --- | --- |
+| `GNN/gnn_overview.py` | The graph network classes adapt Phillip Lippe’s UvA Deep Learning Tutorial 7. The local file credits the author and the repository includes the MIT copyright and permission notice. [Source notebook](https://github.com/phlippe/uvadlc_notebooks/blob/master/docs/tutorial_notebooks/tutorial7/GNN_overview.ipynb) · [MIT license](GNN/licenses/uva-dl-notebooks.txt) |
+| `UNet/` | The segmentation implementation adapts milesial/Pytorch-UNet. The upstream code and its modified versions are distributed under GNU GPL v3. The training, evaluation and Dice utility files identify project modifications. [Upstream source](https://github.com/milesial/Pytorch-UNet/tree/21d7850f2af30a9695bbeea75f3136aa538cfc4a) · [GPL v3](UNet/LICENSE) |
+| `Pythia/eleuther_pythia/` | The included files match EleutherAI’s Pythia reference repository at the linked revision. Its Apache 2.0 license and file-level notices are retained. In particular, `utils/mmap_dataset.py` incorporates Facebook code under MIT. [Upstream revision](https://github.com/EleutherAI/pythia/tree/a19eecb807ec2c79a39ebf18108816e6ffffc1d5) · [Apache 2.0](Pythia/eleuther_pythia/LICENSE) · [fairseq MIT notice](licenses/fairseq-MIT.txt) |
+| `3DCNN/train_3dcnn.py` | The trainer was supplied to the project by its research advisor. Its original source and redistribution terms have yet to be confirmed. The network architecture closely resembles Andreas Zoglauer’s GRBLocalizer. The linked MIT license applies to that reference implementation. [GRBLocalizer](https://github.com/zoglauer/gamma-ai/blob/master/grblocalization/GRBLocalizer.py) · [Reference license](licenses/gamma-ai-MIT.txt) |
+| `nlhd.py` in all four model folders | These identical Python implementations translate R code supplied by the research advisor. Authorship of the R source and permission to redistribute the translation have yet to be confirmed. |
+
+The BO scripts import external packages, including PyTorch, BoTorch and GPyTorch. Dataset and pretrained-weight access is governed by the respective providers. For example, the Pythia training script downloads its model and language data separately. [Pythia-70M model card](https://huggingface.co/EleutherAI/pythia-70m) · [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories) · [TinyStories-Instruct](https://huggingface.co/datasets/roneneldan/TinyStoriesInstruct)
